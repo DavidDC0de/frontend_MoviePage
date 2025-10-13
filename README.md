@@ -1,12 +1,36 @@
-# React + Vite
+# 🎬 Movie Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React-based web app that lets users search for movies and view details fetched from a public movie API.  
+Currently includes a search feature and a “Saved Movies” page (in progress).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🔍 Search for movies using the TMDB API  
+- 🎞️ View movie posters, titles, and release years  
+- 💾 (Coming soon) Save your favourite movies to a local list  
+- 🎨 Responsive UI built with React and CSS  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 What I Learned
+
+This was my first React project, where I learned how to:
+- Build and structure components using JSX  
+- Manage state and props  
+- Fetch and display data from an external API  
+- Use conditional rendering for loading/error states  
+- Apply CSS styling  
+
+---
+
+## 🧩 Tech Stack
+
+- **React (JSX)**
+- **JavaScript (ES6+)**
+- **CSS**
+- **Movie API:** [Insert API name here — e.g. OMDb or TMDb]
+
+---
+
