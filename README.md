@@ -7,7 +7,7 @@ Currently includes a search feature and a “Saved Movies” page (in progress).
 
 ## 🚀 Features
 
-- 🔍 Search for movies using the TMDB API  
+- 🔍 Search for movies using the TMDb API  
 - 🎞️ View movie posters, titles, and release years  
 - 💾 (Coming soon) Save your favourite movies to a local list  
 - 🎨 Responsive UI built with React and CSS  
@@ -28,17 +28,15 @@ This was my first React project, where I learned how to:
 ## 🧩 Tech Stack
 
 - **React (JSX)**
-- **JavaScript (ES6+)**
+- **JavaScript**
 - **CSS**
-- **Movie API:** [Insert API name here — e.g. OMDb or TMDb]
+- **Movie API:** TMDb
 
 ---
 
 ## 🏗️ Future Improvements
 - Implement “Save to Favourites” functionality
-- Add pagination or infinite scroll
 - Create a movie detail page
-- Add dark/light mode
 
 ## 🙌 Acknowledgements
 
