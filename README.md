@@ -34,3 +34,13 @@ This was my first React project, where I learned how to:
 
 ---
 
+## 🏗️ Future Improvements
+- Implement “Save to Favourites” functionality
+- Add pagination or infinite scroll
+- Create a movie detail page
+- Add dark/light mode
+
+## 🙌 Acknowledgements
+
+This project was inspired by a YouTube tutorial on building a React movie app.
+I followed it to learn React fundamentals and later customized it to fit my own style and features.
